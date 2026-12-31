@@ -13,7 +13,7 @@
   <img src="assets/intro.svg" width="100%" alt="Rishu Raj · B.Tech CSE (AI/ML) at Parul University, Class of 2028. I build Python APIs and React apps and explore voice and gesture controls." />
 </picture>
 
-## <img src="assets/folder.svg" width="26" alt="" /> Featured projects
+## <a name="-featured-projects"></a><img src="assets/featured-projects.svg" width="343" alt="Featured Projects" />
 
 <p>
   <a href="https://github.com/rishu072/dukaansaathi-ai"><picture>
