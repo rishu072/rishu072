@@ -3,14 +3,15 @@
 </p>
 
 <p align="center">
-  <a href="mailto:rishurajan102030@gmail.com"><strong>Email</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/rishu072?tab=repositories"><strong>Repositories</strong></a>
-  &nbsp; · &nbsp;
-  <a href="https://github.com/rishu072/Leetcode-Solution"><strong>DSA solutions</strong></a>
+  <a href="mailto:rishurajan102030@gmail.com"><img src="assets/email.svg" alt="Email Rishu" width="26%" /></a>
+  <a href="https://github.com/rishu072?tab=repositories"><img src="assets/repos.svg" alt="Repositories" width="34%" /></a>
+  <a href="https://github.com/rishu072/Leetcode-Solution"><img src="assets/dsa.svg" alt="DSA solutions" width="36%" /></a>
 </p>
 
-I’m **Rishu Raj**, a **B.Tech CSE (AI/ML)** student at **Parul University**, Class of 2028. I build Python APIs and React apps, and I like experimenting with voice and gesture controls.
+<picture>
+  <source media="(max-width: 580px)" srcset="assets/intro-mobile.svg" />
+  <img src="assets/intro.svg" width="100%" alt="Rishu Raj · B.Tech CSE (AI/ML) at Parul University, Class of 2028. I build Python APIs and React apps and explore voice and gesture controls." />
+</picture>
 
 ## <img src="assets/folder.svg" width="26" alt="" /> Featured projects
 
