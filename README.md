@@ -43,14 +43,14 @@
   </picture></a>
 </p>
 
-## <img src="assets/terminal.svg" width="26" alt="" /> My toolkit
+## <a name="-my-toolkit"></a><img src="assets/toolkit-title.svg" width="232" alt="My Toolkit" />
 
 <p align="center">
   <img width="94%" src="assets/toolkit.svg" alt="Python, Java, JavaScript, Django, React, Next.js, MongoDB, Git, Docker and Linux" />
 </p>
 
 <details>
-<summary>See all languages, frameworks and tools</summary>
+<summary><strong>See all languages, frameworks and tools</strong></summary>
 
 **Languages** &nbsp; `Python` `Java` `JavaScript` `SQL`  
 **Frontend** &nbsp; `React` `Next.js` `HTML` `CSS`  
@@ -60,12 +60,13 @@
 
 </details>
 
-## <img src="assets/cup.svg" width="26" alt="" /> Open source & challenges
+## <a name="-open-source--challenges"></a><img src="assets/challenges-title.svg" width="450" alt="Open Source &amp; Challenges" />
 
-- **Open source** · In [sktime PR #12584](https://github.com/sktime/sktime/pull/12584), I corrected the documented default for `n_neighbors` from 5 to 1 and fixed a regression example.
-- **Problem solving** · I practice data structures and algorithms on **LeetCode** and **Codeforces**.
-- **Hackathons** · I participated in **Smart India Hackathon 2025** and **Neurathon 2026**.
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/activities-mobile.svg" />
+  <img src="assets/activities.svg" width="100%" alt="Open source. I improve documentation and examples for Python projects. Problem solving. I practice data structures and algorithms on LeetCode and Codeforces. Hackathons. I took part in Smart India Hackathon 2025 and Neurathon 2026." />
+</picture>
 
-<p align="center">Want to build something together? <a href="mailto:rishurajan102030@gmail.com"><strong>rishurajan102030@gmail.com</strong></a></p>
+<p align="center">Want to build something together?</p>
 
 <img src="assets/midnight-express.svg" width="100%" alt="Eat, code, sleep, repeat. A night train crosses the skyline." />
