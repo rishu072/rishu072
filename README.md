@@ -49,8 +49,6 @@ I’m **Rishu Raj**, a **B.Tech CSE (AI/ML)** student at **Parul University**, C
   </tr>
 </table>
 
-I’ve also built a DSA revision tracker, a GitHub analytics dashboard, an accessible AI reader and [Letterdesk](https://github.com/rishu072/Credichain-LoR), a DApp for requesting and approving recommendation letters.
-
 ## <img src="assets/terminal.svg" width="26" alt="" /> My toolkit
 
 <p align="center">
