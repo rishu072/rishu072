@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="66" height="66" viewBox="0 0 22 22" role="img" aria-labelledby="title desc">
+<title id="title">terminal</title><desc id="desc"></desc>
+<defs><clipPath id="corners"><rect width="22" height="22" rx="0"/></clipPath></defs>
+<style>.glint{animation:glint 3.2s ease-in-out 0s infinite}@keyframes glint{0%,100%{opacity:.32}48%{opacity:1}}
+.wink{animation:wink 4.8s steps(1) 0s infinite}@keyframes wink{0%,92%,98%,100%{opacity:1}93%,97%{opacity:0}}
+.spark{animation:spark 2.3s ease-in-out -1.2s infinite}@keyframes spark{0%,100%{opacity:1}50%{opacity:.22}}
+.blink{animation:blink 1.24s steps(1) 0s infinite}@keyframes blink{0%,60%{opacity:1}61%,100%{opacity:0}}
+.bob{animation:bob 3.6s ease-in-out 0s infinite}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g clip-path="url(#corners)"><g shape-rendering="crispEdges"><path fill="#0d102c" d="M2 3h18v1h-18zM1 4h1v1h-1zM20 4h1v1h-1zM1 5h1v1h-1zM3 5h16v1h-16zM20 5h1v1h-1zM1 6h1v1h-1zM3 6h16v1h-16zM20 6h1v1h-1zM1 7h1v1h-1zM3 7h2v1h-2zM7 7h12v1h-12zM20 7h1v1h-1zM1 8h1v1h-1zM3 8h3v1h-3zM8 8h11v1h-11zM20 8h1v1h-1zM1 9h1v1h-1zM3 9h4v1h-4zM9 9h10v1h-10zM20 9h1v1h-1zM1 10h1v1h-1zM3 10h5v1h-5zM10 10h9v1h-9zM20 10h1v1h-1zM1 11h1v1h-1zM3 11h4v1h-4zM9 11h10v1h-10zM20 11h1v1h-1zM1 12h1v1h-1zM3 12h3v1h-3zM8 12h4v1h-4zM17 12h2v1h-2zM20 12h1v1h-1zM1 13h1v1h-1zM3 13h2v1h-2zM7 13h5v1h-5zM17 13h2v1h-2zM20 13h1v1h-1zM1 14h1v1h-1zM3 14h16v1h-16zM20 14h1v1h-1zM1 15h1v1h-1zM3 15h16v1h-16zM20 15h1v1h-1zM1 16h1v1h-1zM20 16h1v1h-1zM2 17h18v1h-18z"/><path fill="#c0aaff" d="M2 4h1v1h-1zM19 4h1v1h-1zM2 5h1v1h-1zM19 5h1v1h-1zM2 6h1v1h-1zM19 6h1v1h-1zM2 7h1v1h-1zM19 7h1v1h-1zM2 8h1v1h-1zM19 8h1v1h-1zM2 9h1v1h-1zM19 9h1v1h-1zM2 10h1v1h-1zM19 10h1v1h-1zM2 11h1v1h-1zM19 11h1v1h-1zM2 12h1v1h-1zM19 12h1v1h-1zM2 13h1v1h-1zM19 13h1v1h-1zM2 14h1v1h-1zM19 14h1v1h-1zM2 15h1v1h-1zM19 15h1v1h-1z"/><path fill="#fff4de" d="M3 4h16v1h-16z"/><path fill="#6effdc" d="M5 7h2v1h-2zM6 8h2v1h-2zM7 9h2v1h-2zM8 10h2v1h-2zM7 11h2v1h-2zM6 12h2v1h-2zM12 12h5v1h-5zM5 13h2v1h-2zM12 13h5v1h-5z"/><path fill="#755ab9" d="M2 16h18v1h-18z"/></g></g>
+</svg>
