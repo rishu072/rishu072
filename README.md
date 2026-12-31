@@ -67,6 +67,11 @@
   <img src="assets/activities.svg" width="100%" alt="Open source. I improve documentation and examples for Python projects. Problem solving. I practice data structures and algorithms on LeetCode and Codeforces. Hackathons. I took part in Smart India Hackathon 2025 and Neurathon 2026." />
 </picture>
 
-<p align="center">Want to build something together?</p>
+<p align="center">
+  <picture>
+    <source media="(max-width: 640px)" srcset="assets/build-together-mobile.svg" />
+    <img src="assets/build-together.svg" width="100%" alt="Want to build something together?" />
+  </picture>
+</p>
 
 <img src="assets/midnight-express.svg" width="100%" alt="Eat, code, sleep, repeat. A night train crosses the skyline." />
