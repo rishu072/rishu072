@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/night-shift.svg" width="640" alt="Rishu Raj (@rishu072) — Python full-stack developer interested in AI, machine learning, open source and algorithms" />
+  <img src="assets/night-shift.svg" width="640" alt="Rishu Raj (@rishu072) — Developer and Real-World Problem Solver interested in AI, machine learning, open source and algorithms" />
 </p>
 
 <p align="center">
